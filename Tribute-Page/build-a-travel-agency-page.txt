@@ -1,0 +1,45 @@
+** start of index.html **
+
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <title>"Travel Agency Page"</title> 
+  <meta name="description" content="Explore our exciting travel destions and affordable vacation packages.">   
+</head>  
+<body>
+  <h1>Our World Destinations</h1>
+  <p>Discover the world's most breathtaking locations and start your next adventure today.</p>
+  <h2>Packages</h2>
+  <p>We offer a variety of travel packages tailored to every budget and style.</p>
+  <ul>
+    <li>
+      <a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a>
+    </li>
+    <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a>
+    </li>
+    </ul>
+   <h2>Top Itineraries</h2>
+   <figure>
+     <a href="https://www.freecodecamp.org/learn" target="_blank">
+     <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="Colosseum">
+     </a>
+     <figcaption>Visit the historic colosseum in Rome.</figcaption>
+   </figure>
+   <figure>
+     <a href="https://www.freecodecamp.org/learn" target="_blank">
+     <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="Alps">
+     </a>
+     <figcaption>Experience the majesty of the Alps.</figcaption>
+   </figure>
+   <figure>
+     <a href="https://www.freecodecamp.org/learn" target="_blank">
+     <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="Sea">
+     </a>
+     <figcaption>Relax by the beatiful blue sea.</figcaption>
+   </figure>
+</body>
+</html>
+
+** end of index.html **
+
